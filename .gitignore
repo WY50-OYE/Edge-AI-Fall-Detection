@@ -1,0 +1,17 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.log
+
+# 视频和日志文件
+*.mp4
+*.avi
+log.txt
+
+# STM32 / Keil 编译生成文件
+stm32/MDK-ARM/Objects/
+stm32/MDK-ARM/Listings/
+stm32/MDK-ARM/DebugConfig/
+*.hex
+*.bin
+*.axf
